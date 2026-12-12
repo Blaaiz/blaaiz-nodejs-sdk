@@ -52,7 +52,7 @@
   "devDependencies": {
     "@types/node": "^18.19.119",
     "audit-ci": "^7.0.1",
-    "eslint": "^8.40.0",
+    "eslint": "^10.16.0",
     "eslint-config-standard": "^17.0.0",
     "eslint-plugin-import": "^2.27.5",
     "eslint-plugin-n": "^15.7.0",
