@@ -1,0 +1,16 @@
+# cooldown: Dependabot proposes a release only after it is public for 7 days. Most malicious
+# releases are removed from the registry in that time. Security updates ignore the cooldown.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
